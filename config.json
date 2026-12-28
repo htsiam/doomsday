@@ -1,0 +1,16 @@
+{
+  "username": "Doctor_Doom",
+  "host": "doomsday.mangoohost.live",
+  "port": 25565,
+  "auth": "offline",
+  "version": false,
+  "viewDistance": 2,
+  "reconnect": {
+    "delayMs": 10000
+  },
+  "afk": {
+    "stepIntervalMs": 1500,
+    "jumpDurationMs": 500
+  },
+  "fallbackHost": "145.241.206.229"
+}

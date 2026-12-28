@@ -1,0 +1,25 @@
+{
+  "name": "minecraft-afk-bot",
+  "version": "3.1.0",
+  "description": "Minecraft AFK bot with 10-second reconnect, configurable primary and fallback server addresses.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "check": "node --check bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "nuekkis (customized)",
+  "license": "MIT",
+  "dependencies": {
+    "mineflayer": "^4.39.1"
+  },
+  "keywords": [
+    "minecraft",
+    "afk",
+    "mineflayer",
+    "purpur",
+    "aternos"
+  ]
+}
